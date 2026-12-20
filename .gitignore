@@ -1,0 +1,20 @@
+# data, model weights and run outputs (downloaded or produced locally)
+data/
+models/
+models.zip
+results/
+logs/
+run_all.out
+
+# benchmark evaluator files, not redistributed (see README)
+/evaluate.py
+/eval_utils.py
+
+# private documents
+report.pdf
+
+# Python / OS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
